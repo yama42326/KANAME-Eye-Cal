@@ -1,0 +1,52 @@
+{
+    "target_width": 4320,
+    "target_height": 3840,
+    "crop_y_min": 0,
+    "crop_y_max": 3839,
+    "cameras": [
+        {
+            "camera_id": 107,
+            "local_homography_matrix": [
+                [
+                    1.1036410889288122,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    1.0,
+                    50.004638671875
+                ],
+                [
+                    0.0,
+                    0.0,
+                    1.0
+                ]
+            ],
+            "output_width": 2384,
+            "output_height": 3839
+        },
+        {
+            "camera_id": 108,
+            "local_homography_matrix": [
+                [
+                    1.1036410889288122,
+                    0.0,
+                    0.23888900269480473
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    1.0
+                ]
+            ],
+            "output_width": 2383,
+            "output_height": 3839
+        }
+    ]
+}
